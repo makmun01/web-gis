@@ -28,9 +28,9 @@
             </div>
             <div class="col-lg-5">
                 <div class="bg-white bg-opacity-10 border border-white border-opacity-25 rounded-4 p-2">
-                    <img src="{{ $profil ? $profil->fotoUrl() : asset('images/hero-jumiang.svg') }}" alt="Ilustrasi Kawasan Wisata Pantai Jumiang Pamekasan" class="img-fluid rounded-3 w-100" style="max-height: 310px; object-fit: cover;">
-                    <div class="small text-white-50 text-center mt-2">
-                        <i class="bi bi-image me-1"></i> Visual ilustrasi kawasan Pantai Jumiang (dapat diperbarui Admin melalui menu Profil Wisata)
+                    <img src="{{ $profil ? $profil->fotoUrl() : asset('images/pantai-jumiang-hero.jpg') }}" alt="Foto Kawasan Wisata Pantai Jumiang Pamekasan" class="img-fluid rounded-3 w-100" style="max-height: 310px; object-fit: cover;">
+                    <div class="small text-white text-center mt-2" style="opacity: 0.9;">
+                        <i class="bi bi-camera me-1"></i> Kawasan Pesisir Pantai Jumiang, Pamekasan (Wikimedia Commons, CC0)
                     </div>
                 </div>
             </div>

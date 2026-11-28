@@ -76,8 +76,8 @@ body {
 }
 
 .hero-jumiang {
-    background: linear-gradient(125deg, rgba(3, 105, 161, 0.92), rgba(15, 118, 110, 0.88)),
-        url('/images/hero-jumiang.svg') center/cover no-repeat;
+    background: linear-gradient(125deg, rgba(3, 105, 161, 0.72), rgba(15, 118, 110, 0.66)),
+        url('/images/pantai-jumiang-hero.jpg') center/cover no-repeat;
     color: #fff;
     border-radius: 1.25rem;
     overflow: hidden;

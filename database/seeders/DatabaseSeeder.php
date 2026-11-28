@@ -382,7 +382,7 @@ class DatabaseSeeder extends Seeder
                 'potensi_ekonomi' => "[Konten Awal — Dapat Diperbarui Admin]\nKehadiran wisatawan mendukung perputaran ekonomi masyarakat Desa Tanjung dan sekitarnya melalui sektor perikanan tangkap, jasa wisata, pengelolaan area parkir, serta perdagangan produk lokal.",
                 'potensi_umkm' => "[Konten Awal — Dapat Diperbarui Admin]\nPelaku UMKM di sekitar kawasan memproduksi olahan ikan laut, kuliner ikan bakar khas Madura, minuman segar pesisir, oleh-oleh terasi dan keripik laut, serta kerajinan lokal.",
                 'informasi_geografis' => "[Konten Awal — Dapat Diperbarui Admin]\nSecara administratif berada di Desa Tanjung, Kecamatan Pademawu, Kabupaten Pamekasan, Provinsi Jawa Timur. Seluruh titik lokasi, fasilitas umum, dan gerai UMKM dipetakan menggunakan sistem koordinat geografis WGS 84 (EPSG:4326) pada basis data PostgreSQL/PostGIS.",
-                'foto_kawasan' => 'images/hero-jumiang.svg',
+                'foto_kawasan' => 'images/pantai-jumiang-hero.jpg',
                 'alamat_sekretariat' => 'Desa Tanjung, Kec. Pademawu, Kab. Pamekasan, Jawa Timur',
             ]
         );

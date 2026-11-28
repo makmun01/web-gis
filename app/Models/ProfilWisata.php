@@ -33,6 +33,6 @@ class ProfilWisata extends Model
             return asset('storage/'.$this->foto_kawasan);
         }
 
-        return asset('images/hero-jumiang.svg');
+        return asset('images/pantai-jumiang-hero.jpg');
     }
 }
