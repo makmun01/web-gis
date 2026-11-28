@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-label="Ilustrasi Pantai Jumiang Pamekasan">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="55%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8f4ec"/>
+      <stop offset="100%" stop-color="#eadbc0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="640" fill="url(#sky)"/>
+  <circle cx="930" cy="175" r="78" fill="#fde68a" opacity="0.9"/>
+  <circle cx="930" cy="175" r="115" fill="#fde68a" opacity="0.22"/>
+  <path d="M0 355 Q300 320 600 350 T1200 340 L1200 640 L0 640 Z" fill="url(#sea)"/>
+  <path d="M0 390 Q240 365 480 392 T960 382 T1200 395" fill="none" stroke="#bae6fd" stroke-width="4" opacity="0.45"/>
+  <path d="M40 430 Q300 410 560 432 T1120 422" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.35"/>
+  <path d="M0 295 L155 245 L285 280 L395 360 L0 390 Z" fill="#134e4a" opacity="0.92"/>
+  <path d="M0 330 L130 290 L265 335 L360 388 L0 410 Z" fill="#115e59"/>
+  <path d="M0 505 Q380 460 760 515 T1200 485 L1200 640 L0 640 Z" fill="url(#sand)"/>
+  <path d="M0 520 Q380 475 760 530 T1200 500" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.65"/>
+  <path d="M770 365 L850 365 L836 383 L784 383 Z" fill="#ffffff"/>
+  <path d="M810 315 L810 365 L842 355 Z" fill="#f8f4ec" opacity="0.95"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Gardu Pandang Tebing Jumiang Demo">
+  <rect width="800" height="500" fill="#0f766e"/>
+  <circle cx="190" cy="125" r="46" fill="#fef08a" opacity="0.9"/>
+  <path d="M0 290 Q280 265 540 295 T800 280 L800 500 L0 500 Z" fill="#0369a1"/>
+  <path d="M430 225 L620 185 L800 235 L800 500 L370 500 Z" fill="#134e4a"/>
+  <path d="M0 400 Q260 375 490 415 L490 500 L0 500 Z" fill="#f8f4ec"/>
+  <rect x="28" y="28" width="120" height="34" rx="17" fill="#ffffff" opacity="0.9"/>
+  <text x="88" y="50" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0f766e">DEMO FOTO</text>
+</svg>

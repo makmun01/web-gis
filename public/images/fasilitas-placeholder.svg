@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Fasilitas Kawasan Wisata">
+  <rect width="800" height="500" fill="#e0f2fe"/>
+  <rect x="270" y="150" width="260" height="170" rx="18" fill="#0369a1" opacity="0.14"/>
+  <path d="M320 270 L320 205 L400 165 L480 205 L480 270 Z" fill="#0369a1"/>
+  <rect x="382" y="220" width="36" height="50" rx="4" fill="#ffffff"/>
+  <text x="400" y="365" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#0369a1">FASILITAS WISATA</text>
+</svg>

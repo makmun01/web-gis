@@ -1,0 +1,3 @@
+@echo off
+echo Menghentikan PostgreSQL 16...
+"C:\Users\core\pgsql16\bin\pg_ctl.exe" -D "C:\Users\core\pgsql16\data" stop
